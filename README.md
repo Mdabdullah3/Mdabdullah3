@@ -21,11 +21,8 @@ I build production web products for brands, startups, and agencies, and I ship t
 | [CreBelFin](https://crebelfin.lu) | Trilingual (FR/EN/PT) credit-broker platform for Luxembourg with a loan simulator and 5-step financing request flow | Next.js, Supabase, i18n |
 | [Haya by Amina](https://hayabyamina.myshopify.com/) | Custom Shopify storefront for a modest fashion brand | Shopify, Liquid, Storefront API |
 | [Bookt](https://bookt.dk/) | Booking management software for Danish salons | Vue.js, Laravel, REST APIs |
-| [Vestornet](https://vestornet.com/) | Social network for mortgage professionals, web and mobile | React, React Native, Laravel |
 | [ReadyHow](https://readyhow.com/) | Multi-vendor e-commerce platform with vendor dashboards | Next.js, Node.js, MongoDB |
-| [ForYouOutcall](https://foryououtcall.com) | SEO-driven service marketplace for Dubai with programmatic service-and-area landing pages | Next.js, TypeScript, SEO |
-| [ITServicesBD](https://itservicesbd.com) | WordPress-powered IT services and e-commerce solutions for a Bangladeshi agency | WordPress, WooCommerce, SEO |
-| [IPTV HD Live](https://iptvhdlive.com) | Subscription streaming platform with 18,000+ live channels, movies, and series, plus a 24-hour free trial | Next.js, TypeScript, SEO |
+| [Vestornet](https://vestornet.com/) | Social network for mortgage professionals, web and mobile | React, React Native, Laravel |
 
 
 ## For agencies
